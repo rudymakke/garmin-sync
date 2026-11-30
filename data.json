@@ -1230,10 +1230,22 @@
       "hrv_overnight_ms": 49,
       "sleep_hours": 7.5,
       "sleep_score": 83,
-      "body_battery_low": 43,
+      "body_battery_low": 22,
       "body_battery_high": 83,
-      "stress_avg": 35,
-      "steps": 3177,
+      "stress_avg": 34,
+      "steps": 7617,
+      "training_readiness": null
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "resting_hr": 44,
+      "hrv_overnight_ms": 50,
+      "sleep_hours": 6.6,
+      "sleep_score": 68,
+      "body_battery_low": 27,
+      "body_battery_high": 75,
+      "stress_avg": 24,
+      "steps": 7374,
       "training_readiness": null
     }
   },
@@ -77389,7 +77401,7 @@
     }
   },
   "current": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "ftp_watts": 237,
     "weight_kg": 72.0,
     "weight_date": "2026-11-20",
