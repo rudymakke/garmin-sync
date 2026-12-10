@@ -1346,14 +1346,26 @@
     },
     "2026-12-09": {
       "date": "2026-12-09",
-      "resting_hr": 41,
+      "resting_hr": 40,
       "hrv_overnight_ms": 58,
       "sleep_hours": 6.8,
       "sleep_score": 74,
       "body_battery_low": 30,
       "body_battery_high": 99,
-      "stress_avg": 29,
-      "steps": 7572,
+      "stress_avg": 27,
+      "steps": 7749,
+      "training_readiness": null
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "resting_hr": 39,
+      "hrv_overnight_ms": 62,
+      "sleep_hours": 6.2,
+      "sleep_score": 81,
+      "body_battery_low": 35,
+      "body_battery_high": 96,
+      "stress_avg": 21,
+      "steps": 6818,
       "training_readiness": null
     }
   },
@@ -82305,13 +82317,29 @@
       "tss": 51.0,
       "tss_source": "power",
       "intensity_factor": 0.77
+    },
+    "25348989476": {
+      "id": 25348989476,
+      "name": "Pesi",
+      "type": "strength_training",
+      "start_time": "2026-12-10 05:29:56",
+      "duration_min": 12.8,
+      "distance_km": null,
+      "elev_gain_m": null,
+      "calories": 43.0,
+      "avg_hr": 81.0,
+      "max_hr": 137.0,
+      "training_effect_aerobic": 0.1,
+      "training_effect_anaerobic": 0.4,
+      "tss": 0.4,
+      "tss_source": "stima_da_training_effect"
     }
   },
   "current": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ftp_watts": 233,
-    "weight_kg": 71.8,
-    "weight_date": "2026-12-05",
+    "weight_kg": 71.5,
+    "weight_date": "2026-12-10",
     "max_hr_observed": 166.0,
     "max_hr_configured": 191,
     "max_hr_used": 191,
